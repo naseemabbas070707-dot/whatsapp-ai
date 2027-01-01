@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "285854709135",
+    "project_id": "whatsapp-ai-f0099",
+    "storage_bucket": "whatsapp-ai-f0099.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:285854709135:android:2c89c297c1355f4fb6c7fa",
+        "android_client_info": {
+          "package_name": "com.naseem.whatsappai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5h2v28bav0iT6BBJDiT09XuNP81Tikzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
